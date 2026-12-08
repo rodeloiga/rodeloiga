@@ -26,10 +26,6 @@ designers, and AI agents produce against the rules.
 
 ## Selected work
 
-- [inak.co](https://inak.co): the caregiving app for
-  caregivers. Guided setup, a starter care plan, shared
-  tasks and appointments, a care log, and a mentorship
-  community. Live since December 2026.  
 - [verification-loop](https://github.com/rodeloiga/verification-loop):
   a build-time verification loop for AI agents. The agent
   checks its own work, fixes what it is authorized to fix, and

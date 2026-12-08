@@ -4,7 +4,7 @@ I am a Creative Technology Program Manager (PMP, CSM) and
 Principal at Lēdor Labs, based in Brooklyn, New York. Before
 Lēdor, I spent 18 years at FIT and the School of Visual Arts
 running technology operations for art and design programs: the
-intFX and FabLab print operation at FIT, then systems for
+PrintFX and FabLab print operation at FIT, then systems for
 the BFA Photography and MFA Interaction Design programs at SVA.
 
 I manage delivery systems: the specifications, agent
@@ -30,7 +30,7 @@ designers, and AI agents produce against the rules.
   caregivers. Guided setup, a starter care plan, shared
   tasks and appointments, a care log, and a mentorship
   community. Live since December 2026.  
-- - [verification-loop](https://github.com/rodeloiga/verification-loop):
+- [verification-loop](https://github.com/rodeloiga/verification-loop):
   a build-time verification loop for AI agents. The agent
   checks its own work, fixes what it is authorized to fix, and
   escalates the rest in one standard format.
